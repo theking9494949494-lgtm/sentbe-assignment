@@ -1,0 +1,73 @@
+HELP.md
+.gradle
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+bin/
+!**/src/main/**/bin/
+!**/src/test/**/bin/
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+out/
+!**/src/main/**/out/
+!**/src/test/**/out/
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+### VS Code ###
+.vscode/
+
+### macOS ###
+.DS_Store
+**/.DS_Store
+
+### Logs ###
+*.log
+logs/
+
+### OMC ###
+.omc/
+
+### Local Spring config ###
+application-local.yaml
+application-local.yml
+application-local.properties
+application-secret.yaml
+application-secret.yml
+
+### Env files ###
+.env
+.env.local
+.env.*.local
+
+### Assignment spec ###
+internal_product_tech/
+
+### AI usage log ###
+.ai-log/
+
+### Claude Code workspace docs ###
+claudedocs/
+
+### Claude Code ###
+.claude/hooks/
+.claude/settings*.json

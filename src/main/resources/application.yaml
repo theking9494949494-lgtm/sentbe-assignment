@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: compliance-gateway
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/compliance_gateway}
+    username: ${DB_USERNAME:compliance}
+    password: ${DB_PASSWORD:compliance}
+    driver-class-name: org.postgresql.Driver
